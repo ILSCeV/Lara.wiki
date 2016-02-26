@@ -32,6 +32,26 @@
 
 8. Create a new MySQL database named "lara-vedst" in XAMPP (e.g. by using http://127.0.0.1/phpmyadmin ) and update database schema - ```$> php artisan migrate --seed```
 
-*At this point you should be able to run Lara VedSt without error here: http://127.0.0.1/ or http://localhost/*
+9. Edit environment variables in the file ```.env``` located in ```/var/www/lara-vedst/```:
+  - set "APP_ENV=production" _(or e.g. "development" depending on your context)_
+  - set "APP_DEBUG=false" 
+  - enter new random key to "APP_KEY=" (32 signs)
+  - set "DB_HOST", "DB_DATABASE", "DB_USERNAME" and "DB_PASSWORD" to your database credentials
 
-*For development purposes a workaround is built into the LoginController which assigns a random dummy-user at each login event, ignoring login/password input from user.*
+10. For development purposes a workaround is built into the LoginController which assigns a random dummy-user at each login event, ignoring login/password input from user. Change it to the your actual authentification routine.
+
+11. Run this once:
+```$> php artisan config:cache ```
+
+12. Do this on deploying to **PRODUCTION ONLY**:	
+ - remove `/logs` route from `/App/Http/routes.php`
+ - remove `rap2hpoutre/laravel-log-viewer` from `composer.json` and `config/app.php`
+ - update dependencies: ```$> composer update```
+
+13. **ATTENTION:** Do this on deploying to **DEVELOPMENT ONLY** or **ONLY on the very FIRST PRODUCTION DEPLOYMENT**:	
+> *******************************************************************************
+> IF YOU RUN ANY OF THE FOLLOWING COMMANDS ON A PRODUCTION SERVER YOU WILL DELETE THE WHOLE DATABASE!
+> STOP HERE IF YOU ARE IN PRODUCTION. YOU HAVE BEEN WARNED.
+> *******************************************************************************
+
+```$> php artisan migrate:refresh --seed ```
