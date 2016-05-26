@@ -1,3 +1,5 @@
+**(This guide is not tested yet! Wait for master branch update before doing anything. Contact [Maxim](https://github.com/4D44H) if you are not sure.)**
+
 The 2.0 version of Lara has a lot of changes in the application architecture. 
 With the upgrade the database schema will be partially changed and all existing events converted to the new standard. This change can not be rolled back afterwards.
 
