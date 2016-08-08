@@ -7,12 +7,13 @@ To allow contributors who don't know German well enough to participate in the de
 - Answers to issues / pull requests can be either in **English** or in **German** - whatever is more convenient for the participants. 
 
 ## Bug reports 
-Bug reports may be either sent directly at [Maxim](mailto:maxim.drachinskiy@bc-studentenclub.de) via E-Mail or in the form of a pull request containing a problem description:
+Bug reports may be either sent directly at [Maxim](mailto:maxim.drachinskiy@bc-studentenclub.de) via E-Mail or in the form of a pull request. 
+
+Please describe the problem in as many details as possible, yet at least including:
 - where (URL) and when (time) was the problem seen?
 - what went wrong?
 - what did you expect instead?
 - did it happen only once or is the problem still there?
-- (additional) as many details as possible.
 
 To encourage active collaboration **we strongly encourage pull requests, not just bug reports**!
 
