@@ -17,6 +17,8 @@ Please describe the problem in as many details as possible, yet at least includi
 
 To encourage active collaboration **we strongly encourage pull requests, not just bug reports**!
 
+After the pull request or an email with the bug report is submitted, an issue will be opened by the current project supervisor (right now that's [Maxim](https://github.com/4D44H/)).
+
 ## I want to submit some code!
 Awesome! We try to get our code as close as possible to the following Coding Style Guides:
 - [PSR-2 Code Standard](https://github.com/php-fig/fig-standards/blob/master/accepted/PSR-2-coding-style-guide.md) for PHP
