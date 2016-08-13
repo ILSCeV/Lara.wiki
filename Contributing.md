@@ -33,12 +33,16 @@ Afterwards [create a pull request](https://github.com/ILSCeV/lara-vedst/compare)
 ## Which branch?
 *(Right now this structure is not implemented yet -> planned for 08.08.2016-15.08.2016)*
 
-**tl;dr**:
-- **master** has the latest stable production-ready state.
+- **master** has the latest stable production-ready state. 
+
+Generally, you should **NOT** create pull requests to **master** - please use development branches instead (listed below):
+
 - **develop** has latest delivered development changes for the next release. 
 - **feature branches** are used to develop new features for the upcoming or a distant future release.
 - **release branches** support preparation of a new production release and allow for last-minute minor bug fixes and Co.
 - **hotfix branches** are for when a critical bug in a production version must be resolved immediately - the essence is that work of team members (on the develop branch) can continue, while another person is preparing a quick production fix.
+
+**tl;dr**:
 
 <img src="http://nvie.com/img/git-model@2x.png" width="500">
 
