@@ -58,15 +58,21 @@
 
 10. For development purposes a workaround is built into the LoginController which assigns a random dummy-user at each login event, ignoring login/password input from user. Change it to the your actual authentification routine.
 
-11. Run this once:
+11. Install Node(https://nodejs.org/en/) then run (in the lara-vedst directory):
+  -  ```$> npm install ```
+  - ```$> npm install --global gulp```
+  -  ```$> gulp ```
+  -  This will install typescript and gulp and running gulp will compile the typescript sources to the ```bundle.js``` file in ```/public/bin/```. Note that installing all dependencies may take a while but you can already proceed with the next steps.
+
+12. Run this once:
 ```$> php artisan config:cache ```
 
-12. Do this on deploying to **PRODUCTION ONLY**:	
+13. Do this on deploying to **PRODUCTION ONLY**:	
  - remove `/logs` route from `/App/Http/routes.php`
  - remove `rap2hpoutre/laravel-log-viewer` from `composer.json` and `config/app.php`
  - update dependencies: ```$> composer update```
 
-13. **ATTENTION:** Do this on deploying to **DEVELOPMENT ONLY** or **ONLY on the very FIRST PRODUCTION DEPLOYMENT**:	
+14. **ATTENTION:** Do this on deploying to **DEVELOPMENT ONLY** or **ONLY on the very FIRST PRODUCTION DEPLOYMENT**:	
 > *******************************************************************************
 > IF YOU RUN ANY OF THE FOLLOWING COMMANDS ON A PRODUCTION SERVER YOU WILL DELETE THE WHOLE DATABASE!
 > STOP HERE IF YOU ARE IN PRODUCTION. YOU HAVE BEEN WARNED.
