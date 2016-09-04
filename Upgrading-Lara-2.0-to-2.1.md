@@ -30,6 +30,9 @@ All events/task and other data will remain in place and can still be accessed af
  - **environment variables in the file ".env"** located in the "lara-vedst" folder for things like application key, debugging on/off and database connection.
  - **"LoginController.php"** in "lara-vedst/app/Http/Controllers" to switch between Authentification workaround and your production auth routines
 
-7. **Restart the application** (run "php artisan up" in the "lara-vedst" folder via the command line)
+7. Run this once:
+```$> php artisan config:cache ```
+
+8. **Restart the application** (run "php artisan up" in the "lara-vedst" folder via the command line)
 
 This should be it. Keep flying :)
