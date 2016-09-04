@@ -45,16 +45,16 @@
 
 7. Restart the server: ```$> /etc/init.d/httpd restart```
 
-8. Create a MySQL database named "lara-vedst":
+8. Rename the file ```.env.example``` located in ```/var/www/lara-vedst/``` into ```.env``` and edit environment variables:
+  - set "APP_ENV=production" _(or e.g. "development" depending on your context)_
+  - set "APP_DEBUG=false" _(or "true" for development)_
+  - set a new application key with ```$> php artisan key:generate```
+  - set "DB_HOST", "DB_DATABASE", "DB_USERNAME" and "DB_PASSWORD" to your database credentials
+
+9. Create a MySQL database named "lara-vedst":
   - switch to MySQL: ```$> mysql –u root –p```
   - create new database named "lara-vedst": ```$> create database lara-vedst```
   - update database schema from /lara-vedst folder: ```$> php artisan migrate --seed```
-
-9. Edit environment variables in the file ```.env``` located in ```/var/www/lara-vedst/```:
-  - set "APP_ENV=production"
-  - set "APP_DEBUG=false" 
-  - set a new application key with ```php artisan key:generate```
-  - set "DB_HOST", "DB_DATABASE", "DB_USERNAME" and "DB_PASSWORD" to your database credentials
 
 10. For development purposes a workaround is built into the LoginController which assigns a random dummy-user at each login event, ignoring login/password input from user. Change it to the your actual authentification routine.
 
