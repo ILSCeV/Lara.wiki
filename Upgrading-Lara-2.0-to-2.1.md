@@ -31,6 +31,7 @@ All events/task and other data will remain in place and can still be accessed af
  - **"LoginController.php"** in "lara-vedst/app/Http/Controllers" to switch between Authentification workaround and your production auth routines
 
 7. Run this once:
+```$> php artisan cache:clear ```
 ```$> php artisan config:cache ```
 
 8. **Restart the application** (run "php artisan up" in the "lara-vedst" folder via the command line)
