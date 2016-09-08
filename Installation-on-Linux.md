@@ -35,6 +35,7 @@
   - ```$> chown -R apache:apache lara-vedst/```
   - ```$> chmod -R 755 lara-vedst/```
   - ```$> chmod -R 777 lara-vedst/storage```
+  - ```$> chmod -R 777 lara-vedst/bootstrap/cache```
 
 7. To hide "/lara-vedst/public" path:
   - open the Apache Server config (*actual filename may vary*): ```$> vi /etc/httpd/conf.d/laravel.conf```
