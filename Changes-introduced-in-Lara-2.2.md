@@ -12,6 +12,7 @@ _(German version below / Deutsche Version unten)_
 * **Framework upgrade**: switched from Laravel 5.2. to 5.3 version. 
 * **Database cleanup**: removed incorrect clubs and substituted for right ones, e.g. "-(bc club)" is now "bc-Club". Will be important for correct statistics counting later.
 * **title**: description. 
+* **title**: description. 
 
 ---
 
