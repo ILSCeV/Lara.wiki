@@ -12,7 +12,6 @@ _(German version below / Deutsche Version unten)_
 * **Framework upgrade**: switched from Laravel 5.2. to 5.3 version. 
 * **Database cleanup**: removed incorrect clubs and substituted for right ones, e.g. "-(bc club)" is now "bc-Club". Will be important for correct statistics counting later.
 * **Statistics (Beta / CL only)**: this time we roll out statistics for testing by CL only. After a round of reviews and following fixes it will be released to all in the next update.
-* **Management pages (CL and Marketing only)**: this time we roll out pages to edit and/or delete shift types (e.g. "Einlass" or "Die Null") with an aim to give you a way to clean up and remove chaos, as well as assign statistical weights to different shifts. Other management tools will be presented in following updates. 
 * **Multiple smaller bugfixes**. 
 
 ---
