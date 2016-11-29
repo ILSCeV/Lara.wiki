@@ -3,7 +3,7 @@ _(German version below / Deutsche Version unten)_
 ## New features and bugfixes:
 * **Month view: whole weeks at beginning/end**: previously events were shown starting at the 1st of each month, which meant months beginning on a sunday had no events from monday to saturday shown. Now the whole week is loaded. 
 * **Month view: past events mask fixed**: events on previous day are now also correctly shown as past events. 
-* **Month and week view: filter state saved again**: fixed a bug preventing the section filter from being saved between page reloads.
+* **Filter state is saved again**: fixed a bug preventing the section filter from being saved between page reloads.
 * **Events: add to own calendar**: click on event icon near event title in month/week/event view now leads to a create new event page in your own google calendar. Support for other calendars (probably in .ical format) is in development. 
 * **Week view: new filter - "show only =FREI="**: shows only empty shifts for the week for a better overview of what's missing. 
 * **Dropdowns close automatically**: dropdowns ("I'll do it!" & similar) now close when you click somewhere else on the page - can now choose club in surveys.
