@@ -22,4 +22,20 @@ _(German version below / Deutsche Version unten)_
 
 
 ## Neue Funktionen und behobene Fehler: 
-* **title**: description. 
+* **Monatsansicht zeigt ganze Wochen**: früher wurde die Tage vom 1. bis 31. jedes Monats angezeigt, was dazu führte, daß Öffnungen vom letzten/nächsten Monat nicht da waren. Jetzt werden ganze Wochen geladen. 
+* **Monatsansicht blendet vergangene Events richtig aus**: und nicht ein Tag später wie bis jetzt.
+* **Sektionauswahl speichert den Zustand wieder**: haben den Fehler behoben der die Filterung jedes Mal auf "Alle Sektionen" gesetzt hat.
+* **Events kann man zu eigenem Google Kalendar hinzufügen**: ein Klick auf das Eventicon öffnet Erstellung von neuem Termin in eigenem Google Kalendar. Speicherung für andere Kalender (via iCal) sowie das Hinzufügen eigener Dienste im Feed sind in Arbeit.
+* **Wochenansicht: neuer Filer "Zeige nur FREIe Dienste an"**: blendet alle eingetragene Dienste aus, um besseren Überblick für AVs und CL darüber zu schaffen, was noch fehlt.
+* **Dropdowns werden nun richtig ausgeblendet**: Mitglieder-, Clubauswahl & Co. werden nun ausgeblendet wenn man sie nicht braucht. Vor allem in mobiler Ansicht der Umfragen kann man nun andere Inputs wieder benutzen.
+* **Hervorhebung eigener Dienste**: wird nun ohne Seitenaktualisierung angezeigt.
+* **Link in INfofeldern der Events**: werden nun erkannt und anklickbar gemacht.
+* **Erzeugen neuer Veranstaltungen: Datum/Uhrzeit wird kontrolliert**: Lara wird vor der Speicherung neuer Events über vorhanden Fehler informieren, z.B. wenn die Endzeit vor der Startzeit liegt usw.
+
+* **Event creation: section choice**: can now choose "bc-Club" from the dropdown again.
+* **Survey create/edit**: fixed bug not allowing time changes.
+* **Framework upgrade**: switched from Laravel 5.2. to 5.3 version. 
+* **Database cleanup**: removed incorrect clubs and substituted for right ones, e.g. "-(bc club)" is now "bc-Club". Will be important for correct statistics counting later.
+* **Statistics (Beta / CL only)**: this time we roll out statistics for testing by CL only. After a round of reviews and following fixes it will be released to all in the next update.
+* **Minor redesign**: reordered buttons in navigation bar and some mobile view fixes.
+* **Multiple smaller bugfixes**.
