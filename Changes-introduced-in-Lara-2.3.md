@@ -15,7 +15,7 @@ _(German version below / Deutsche Version unten)_
 * **Framework upgrade**: switched from Laravel 5.2. to 5.3 version. 
 * **Database cleanup**: removed incorrect clubs and substituted for right ones, e.g. "-(bc club)" is now "bc-Club". Will be important for correct statistics counting later.
 * **Statistics (Beta / CL only)**: this time we roll out statistics for testing by CL only. After a round of reviews and following fixes it will be released to all in the next update.
-* **Minor redesign**: reordered buttons in navigation bar and some mobile view fixes.
+* **Minor redesign**: reordered buttons in navigation bar and some mobile view fixes, fixed footer, section and feature filters in month/week/event views.
 * **Multiple smaller bugfixes**. 
 
 ---
@@ -36,5 +36,5 @@ _(German version below / Deutsche Version unten)_
 * **Framework upgrade**: Laravel Version von 5.2. auf 5.3 aktualisiert. 
 * **Datenbankreinigung**: falsche Datenbankeinträge berichtigt, z.B. "-(bc club)" ist zum "bc-Club" geworden. Wird später für die Statistik wichtig sein.
 * **Statistik (Beta / nur für CL)**: erste Version der Statistik für CL rausgebracht. Nach einer Runde an Feedback wird Statisik mit nächstem Update für alle sichtbar gemacht.
-* **Kleine Designänderungen**: etwas überarbeitete Navigation und Tasten in mobiler Ansicht.
+* **Kleine Designänderungen**: etwas überarbeitete Navigation und Tasten in mobiler Ansicht, Footer, Filtertasten in der Wochen-/NMonats-/Eventansicht.
 * **Mehrere kleinere Fehlerbehebungen**.
