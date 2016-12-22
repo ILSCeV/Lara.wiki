@@ -32,7 +32,7 @@ Afterwards [create a pull request](https://github.com/ILSCeV/lara-vedst/compare)
 
 ## Which branch?
 Release branches:
-- **master** represents current state in Lara on the production server and should only be committed to unless Lara is also updated.
+- **master** represents current state in Lara on the production server and should only be committed to if Lara is also updated.
 - **berta** represents current state in Berta (Beta-version of Lara) and should only be committed to if Berta is also updated.
 - **release/x.x.x** branches are for preparation of new beta/production releases and allow for last-minute minor bug fixes and Co. 
 
