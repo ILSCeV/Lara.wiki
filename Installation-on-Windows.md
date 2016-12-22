@@ -8,7 +8,7 @@
  - Tokenizer PHP Extension
 - Composer
 
-- Laravel 5.2 is already included in this repository.
+- Laravel Framework is already included in this repository.
  
 
 ## Installation on XAMPP on Windows##
@@ -21,22 +21,22 @@
 
 3. Install git - https://windows.github.com/
 
-4. Copy all files from 4D44H/lara-vedst to *C:/xampp/htdocs/lara-vedst*, e.g. using *GitHub For Windows* - clone *4D44H/lara-vedst*
+4. Copy all files from ILSCeV/Lara to *C:/xampp/htdocs/Lara*, e.g. using *GitHub For Windows* - clone *ILSCeV/Lara*
 
-5. Open project directory in the console - ```$> cd c:/xampp/htdocs/lara-vedst``` and update dependencies - ```$> composer update``` 
+5. Open project directory in the console - ```$> cd c:/xampp/htdocs/Lara``` and update dependencies - ```$> composer update``` 
 *(this one can take some time - don't worry, make some tea)*
 
-6. In the Apache Server config (httpd.conf) change ```DocumentRoot "C:/xampp/htdocs``` to ```DocumentRoot "C:/xampp/htdocs/lara-vedst/public"``` to hide "/lara-vedst/public" path.
+6. In the Apache Server config (httpd.conf) change ```DocumentRoot "C:/xampp/htdocs``` to ```DocumentRoot "C:/xampp/htdocs/Lara/public"``` to hide "Lara/public" path.
 
 7. Start both the server and the database, e.g. from XAMPP Control Panel
 
-8. Rename the file ```.env.example``` located in ```/var/www/lara-vedst/``` into ```.env``` and edit environment variables:
+8. Rename the file ```.env.example``` located in ```/var/www/Lara/``` into ```.env``` and edit environment variables:
   - set "APP_ENV=production" _(or e.g. "development" depending on your context)_
   - set "APP_DEBUG=false" _(or "true" for development)_
   - set a new application key with ```php artisan key:generate```
   - set "DB_HOST", "DB_DATABASE", "DB_USERNAME" and "DB_PASSWORD" to your database credentials
 
-9. Create a new MySQL database named "lara-vedst" in XAMPP (e.g. by using http://127.0.0.1/phpmyadmin ) and update database schema - ```$> php artisan migrate --seed```
+9. Create a new MySQL database named "lara" in XAMPP (e.g. by using http://127.0.0.1/phpmyadmin ) and update database schema - ```$> php artisan migrate --seed```
 
 10. For development purposes a workaround is built into the LoginController which assigns a random dummy-user at each login event, ignoring login/password input from user. Change it to the your actual authentification routine.
 
