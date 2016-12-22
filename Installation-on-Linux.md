@@ -25,28 +25,28 @@
 
 4. Copy Lara files with git:
   - open directory: ```$> cd /var/www/```
-  - clone repository with git: ```$> git clone https://github.com/4D44H/lara-vedst.git ```
+  - clone repository with git: ```$> git clone https://github.com/ILSCeV/Lara.git ```
 
 5. Update dependencies: ```$> composer install``` 
 *(this one can take some time - don't worry, make some tea)*
 
 6. Change permissions: 
   - ```$> cd /var/www```
-  - ```$> chown -R apache:apache lara-vedst/```
-  - ```$> chmod -R 755 lara-vedst/```
-  - ```$> chmod -R 777 lara-vedst/storage```
-  - ```$> chmod -R 777 lara-vedst/bootstrap/cache```
+  - ```$> chown -R apache:apache Lara/```
+  - ```$> chmod -R 755 Lara/```
+  - ```$> chmod -R 777 Lara/storage```
+  - ```$> chmod -R 777 Lara/bootstrap/cache```
 
-7. To hide "/lara-vedst/public" path:
-  - open the Apache Server config (*actual filename may vary*): ```$> vi /etc/httpd/conf.d/laravel.conf```
+7. To hide "/Lara/public" path:
+  - open the Apache Server config (*actual filename may vary*): ```$> vi /etc/httpd/conf.d/lara.conf```
   - type ```i``` to enter editing mode
-  - change ```DocumentRoot``` to ```DocumentRoot "var/www/lara-vedst/public"```
+  - change ```DocumentRoot``` to ```DocumentRoot "var/www/Lara/public"```
   - hit ```<ESC>``` to exit editing mode
   - type ```:x``` and hit ```<Return>``` to exit *vi*
 
 7. Restart the server: ```$> /etc/init.d/httpd restart```
 
-8. Rename the file ```.env.example``` located in ```/var/www/lara-vedst/``` into ```.env``` and edit environment variables:
+8. Rename the file ```.env.example``` located in ```/var/www/Lara/``` into ```.env``` and edit environment variables:
   - set "APP_ENV=production" _(or e.g. "development" depending on your context)_
   - set "APP_DEBUG=false" _(or "true" for development)_
   - set a new application key with ```$> php artisan key:generate```
@@ -55,12 +55,12 @@
 9. Create a MySQL database named "lara":
   - switch to MySQL: ```$> mysql –u root –p```
   - create new database named "lara": ```$> create database lara```
-  - update database schema from /lara-vedst folder: ```$> php artisan migrate --seed``` (or import your DB dump)
+  - update database schema from /Lara/ folder: ```$> php artisan migrate --seed``` (or import your DB dump)
 
 10. For development purposes a workaround is built into the LoginController which assigns a random dummy-user at each login event, ignoring login/password input from user. Change it to the your actual authentication routine.
 
 11. For **development** only:
-Install Node (https://nodejs.org/en/) then run (in the lara-vedst directory):
+Install Node (https://nodejs.org/en/) then run (in the /Lara/ directory):
   - ```$> npm install ```
   - ```$> npm install --global gulp```
   - ```$> gulp ```
