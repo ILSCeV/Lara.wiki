@@ -31,8 +31,6 @@ Awesome! We try to get our code as close as possible to the following Coding Sty
 Afterwards [create a pull request](https://github.com/ILSCeV/lara-vedst/compare) and **describe the changes you made** in a couple of sentences. 
 
 ## Which branch?
-*(Right now this structure is not implemented yet -> planned for 08.08.2016-15.08.2016)*
-
 - **master** has the latest stable production-ready state. 
 
 Generally, you should **NOT** create pull requests to **master** - please use development branches instead (listed below):
