@@ -8,7 +8,7 @@
  - Tokenizer PHP Extension
 - Composer
 
-- Laravel 5.2 is already included in this repository.
+- Laravel Framework is already included in this repository.
  
 
 ## Installation on a CentOS production server##
@@ -23,11 +23,11 @@
 
 3. Install git: ```$> yum install git```
 
-4. Copy lara-vedst files with git:
+4. Copy Lara files with git:
   - open directory: ```$> cd /var/www/```
   - clone repository with git: ```$> git clone https://github.com/4D44H/lara-vedst.git ```
 
-5. Update dependencies: ```$> composer update``` 
+5. Update dependencies: ```$> composer install``` 
 *(this one can take some time - don't worry, make some tea)*
 
 6. Change permissions: 
@@ -52,12 +52,12 @@
   - set a new application key with ```$> php artisan key:generate```
   - set "DB_HOST", "DB_DATABASE", "DB_USERNAME" and "DB_PASSWORD" to your database credentials
 
-9. Create a MySQL database named "lara-vedst":
+9. Create a MySQL database named "lara":
   - switch to MySQL: ```$> mysql –u root –p```
-  - create new database named "lara-vedst": ```$> create database lara-vedst```
-  - update database schema from /lara-vedst folder: ```$> php artisan migrate --seed```
+  - create new database named "lara": ```$> create database lara```
+  - update database schema from /lara-vedst folder: ```$> php artisan migrate --seed``` (or import your DB dump)
 
-10. For development purposes a workaround is built into the LoginController which assigns a random dummy-user at each login event, ignoring login/password input from user. Change it to the your actual authentification routine.
+10. For development purposes a workaround is built into the LoginController which assigns a random dummy-user at each login event, ignoring login/password input from user. Change it to the your actual authentication routine.
 
 11. For **development** only:
 Install Node (https://nodejs.org/en/) then run (in the lara-vedst directory):
@@ -68,11 +68,3 @@ Install Node (https://nodejs.org/en/) then run (in the lara-vedst directory):
 
 12. Run this once:
 ```$> php artisan config:cache ```
-
-13. **ATTENTION:** Do this on deploying to **DEVELOPMENT ONLY** or **ONLY on the very FIRST PRODUCTION DEPLOYMENT**:	
-> *******************************************************************************
-> IF YOU RUN ANY OF THE FOLLOWING COMMANDS ON A PRODUCTION SERVER YOU WILL DELETE THE WHOLE DATABASE!
-> STOP HERE IF YOU ARE IN PRODUCTION. YOU HAVE BEEN WARNED.
-> *******************************************************************************
-
-```$> php artisan migrate:refresh --seed ```
