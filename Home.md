@@ -1,1 +1,1 @@
-For a detailed list of open requirements and change-requests visit contact [Maxim](https://github.com/4D44H) to get access to our Trello boards with all the tickets.
+For a detailed list of open requirements and change-requests contact [Maxim](https://github.com/4D44H) to get access to our Trello boards with all the tickets.
