@@ -2,7 +2,7 @@
 
 _(German version below / Deutsche Version unten)_
 
-## New features and bugfixes:
+## Bugfixes:
 - Section filter defaults to "show all"
 - Fixed errors on old events without revision history 
 - Minor refactoring
@@ -11,7 +11,7 @@ _(German version below / Deutsche Version unten)_
 ---
 
 
-## Neue Funktionen und behobene Fehler: 
+## Behobene Fehler: 
 - Events einzelner Sektionen sind jetzt standardmäßig angezeigt solange nicht anders gewünscht
 - Fehler bei älteren Events ohne Änderungshistorie behoben
 - Leichte Refaktorierung
