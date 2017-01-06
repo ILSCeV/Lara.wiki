@@ -1,3 +1,13 @@
+# 06.01.2016 - Lara 2.2.2
+
+## Bugfixes:
+- When a comment is edited, a "save" icon is now shown, similar to shift edits
+- Shift highlighting doesn't disappear when editing a comment to own shifts
+- Fixed a bug in the week view filter where it sometimes got stuck on "Wednesday-Tuesday"
+- Month view: cells from other months now also have a background color (same as current month, for now)
+
+---
+
 # 24.12.2016 - Lara 2.2.1
 
 _(German version below / Deutsche Version unten)_
