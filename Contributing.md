@@ -25,8 +25,9 @@ Awesome! We try to get our code as close as possible to the following Coding Sty
 - [Google JavaScript Style Guide](https://google.github.io/styleguide/javascriptguide.xml) for JS
 - [Google HTML/CSS Style Guide](https://google.github.io/styleguide/htmlcssguide.xml) for HTML/CSS
 - [Google Material Design Guidelines](https://material.google.com/) for UX/UI elements
+- ["How to Write a Git Commit Message" (by Chris Beams)](http://chris.beams.io/posts/git-commit/) for Git commit messages
 
-**Please check that standards before submitting your changes - this will make everyone's life easier**! But if your code style isn't perfect, don't worry - we are not very strict, and functionality is more important than bureaucracy ;)
+**Please check that standards before submitting your changes - this will make everyone's life easier**! 
 
 Afterwards [create a pull request](https://github.com/ILSCeV/lara-vedst/compare) and **describe the changes you made** in a couple of sentences. 
 
