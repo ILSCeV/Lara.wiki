@@ -1,5 +1,3 @@
-**(Wait for master branch update before doing anything. Contact [Maxim](https://github.com/4D44H) if you are not sure.)**
-
 The 2.1 version of Lara has no major changes in the application architecture and should be simply added to an existing setup.
 
 Nevertheless, to prevent data loss and make the transition as easy as possible, please follow this guide to install a clean new Lara 2.1, update the database to the new standard and then link them together.
