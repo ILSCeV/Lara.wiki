@@ -1,3 +1,11 @@
+# 22.01.2016 - Lara 2.2.3
+
+## Bugfixes:
+- On comment deletion the placeholder is set to chosen language
+- More translations in frontend 
+- Google Cal: mobile version on Android 6 allows saving events to Google calendar
+
+---
 # 06.01.2016 - Lara 2.2.2
 
 ## Bugfixes:
