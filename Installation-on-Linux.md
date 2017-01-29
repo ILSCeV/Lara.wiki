@@ -38,7 +38,7 @@
   - ```$> chmod -R 777 Lara/bootstrap/cache```
 
 7. To hide "/Lara/public" path:
-  - open the Apache Server config (*actual filename may vary*): ```$> vi /etc/httpd/conf.d/lara.conf```
+  - open the Apache Server config (*actual filename may vary*): ```$> vi /etc/httpd/conf.d/httpd.conf```
   - type ```i``` to enter editing mode
   - change ```DocumentRoot``` to ```DocumentRoot "var/www/Lara/public"```
   - hit ```<ESC>``` to exit editing mode
