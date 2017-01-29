@@ -1,6 +1,7 @@
 ## Requirements
 - MySQL Database
 - Apache Server
+ - uncomment extensions: ```extension=php_pdo_mysql.dll```, ```extension=php_mysqli.dll```
 - PHP >= 5.4
  - Mcrypt PHP Extension
  - OpenSSL PHP Extension
