@@ -1,3 +1,15 @@
+# 31.01.2016 - Lara 2.3.0
+
+## New features:
+- Month view: on mobile, page will be scrolled to current date automatically. 
+- The navigation bar in the header (with links to different pages and login forms) now sticks to the top of the window everywhere.
+- Event creation: an autofill field was added in place of the dropdown with shift types for adding/editing a new shift. Just start typing to get shift name/time suggestions.
+- Statistics: is now open for all logged in members.
+- Management: for CL and marketing there now exists an option to edit or remove existing shift types: change default name, start/end times and statistical weights, or substitute one shift for another. Accessible via the settings dropdown (gear-shaped icon) in the navigation bar.
+
+---
+
+
 # 22.01.2016 - Lara 2.2.3
 
 ## Bugfixes:
@@ -6,6 +18,8 @@
 - Google Cal: mobile version on Android 6 allows saving events to Google calendar
 
 ---
+
+
 # 06.01.2016 - Lara 2.2.2
 
 ## Bugfixes:
