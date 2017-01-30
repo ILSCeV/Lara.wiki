@@ -1,7 +1,8 @@
 ## Requirements
 - MySQL Database
 - Apache Server
- - uncomment extensions: ```extension=php_pdo_mysql.so```, ```extension=mysqli.so```
+ - in ```httpd.conf```, uncomment rewrite module: ```LoadModule rewrite_module modules/mod_rewrite.so``` 
+ - then uncomment MySQL extensions: ```extension=php_pdo_mysql.so```, ```extension=mysqli.so```
 - PHP >= 5.4
  - Mcrypt PHP Extension
  - OpenSSL PHP Extension
