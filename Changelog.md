@@ -1,4 +1,4 @@
-# 31.01.2016 - Lara 2.3.0
+# 03.02.2017 - Lara 2.3.0
 
 ## New features:
 - Month view: on mobile, page will be scrolled to current date automatically. 
@@ -10,7 +10,7 @@
 ---
 
 
-# 22.01.2016 - Lara 2.2.3
+# 22.01.2017 - Lara 2.2.3
 
 ## Bugfixes:
 - On comment deletion the placeholder is set to chosen language
@@ -20,7 +20,7 @@
 ---
 
 
-# 06.01.2016 - Lara 2.2.2
+# 06.01.2017 - Lara 2.2.2
 
 ## Bugfixes:
 - When a comment is edited, a "save" icon is now shown, similar to shift edits
