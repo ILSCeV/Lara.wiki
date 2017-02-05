@@ -31,13 +31,6 @@ Awesome! We try to get our code as close as possible to the following Coding Sty
 
 Afterwards [create a pull request](https://github.com/ILSCeV/lara-vedst/compare) and **describe the changes you made** in a couple of sentences. 
 
-## git config
-```
-git config --global merge.ff only
-git config --global fetch.prune true
-git config --global pull.rebase true
-```
-
 ## Which branch?
 Release branches:
 - **master** represents current state in Lara on the production server and should only be committed to if Lara is also updated.
@@ -56,6 +49,36 @@ Generally, you should **NOT** create pull requests to **master**, **berta** or *
 
 **Further details:** ["A successful git branching model" by Vincent Driessen](http://nvie.com/posts/a-successful-git-branching-model/)
 
+## Git HowTo
+
+### Git config
+```
+git config --global merge.ff only
+git config --global fetch.prune true
+git config --global pull.rebase true
+```
+
+### Updating your branch
+Assuming you are writing a new feature **feature/supercool** and you want to integrate the latest changes from **develop**:
+ 1. ```git checkout feature/supercool```
+ 2. ```git fetch```
+ 3. ```git rebase origin origin/development```
+ 4. ```git push origin/feature/supercool --force```
+
+### Merging a bugfix or a feature
+Assuming you wrote a new feature **feature/supercool** and you want to integrate it into **develop**:
+ 1. ```git checkout feature/supercool```
+ 2. ```git fetch```
+ 3. ```git rebase origin origin/development```
+ 4. ```git checkout development```
+ 5. ```git rebase origin/development```
+ 6. ```git merge --ff-only feature/supercool```
+ 7. ```git merge --squash feature/supercool```
+
+**Step 6** will take your commits and place them on top of the head of **develop**.
+Alternatively, you can use **step 7** - this will squash your commits to a single one. 
+
+
 ## Versioning
 Given a version number MAJOR.MINOR.PATCH (e.g. 2.0.0), increment the:
 - MAJOR version when you make incompatible API changes,
@@ -67,23 +90,3 @@ Additional labels for pre-release and build metadata are available as extensions
 **Further details**: [Semantic versioning v2.0.0 by Tom Preston-Werner](http://semver.org/)
 
 If you are unsure if your feature qualifies as a major or minor or where to put it, please contact [Maxim](https://github.com/4D44H).
-
-### updating your branch
-Assuming you are writing a new feature 'feature/supercool' and you want to integrate the latest changes from develop.
- 1. git checkout feature/supercool
- 2. git fetch
- 3. git rebase origin origin/development
- 4. git push origin/feature/supercool --force
-
-### Merging a bugfix or feature
-Assuming you wrote a new feature 'feature/supercool' and you want to integrate it into develop.
- 1. git checkout feature/supercool
- 2. git fetch
- 3. git rebase origin origin/development
- 4. git checkout development
- 5. git rebase origin/development
- 6. git merge --ff-only feature/supercool 
- 7. git merge --squash feature/supercool
-
-6 will take your commits and place them on top of the head of develop
-alternatively you can use 7, this will squash your commits to a single one 
