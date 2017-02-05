@@ -1,11 +1,12 @@
 ## Requirements
 - MySQL Database
 - Apache Server
-- PHP >= 5.4
- - Mcrypt PHP Extension
+- PHP >= 5.6.4
  - OpenSSL PHP Extension
+ - PDO PHP Extension
  - Mbstring PHP Extension
  - Tokenizer PHP Extension
+ - XML PHP Extension
 - Composer
 
 - Laravel Framework is already included in this repository.
