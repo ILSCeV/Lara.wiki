@@ -31,6 +31,13 @@ Awesome! We try to get our code as close as possible to the following Coding Sty
 
 Afterwards [create a pull request](https://github.com/ILSCeV/lara-vedst/compare) and **describe the changes you made** in a couple of sentences. 
 
+## git config
+```
+git config --global merge.ff only
+git config --global fetch.prune true
+git config --global pull.rebase true
+```
+
 ## Which branch?
 Release branches:
 - **master** represents current state in Lara on the production server and should only be committed to if Lara is also updated.
