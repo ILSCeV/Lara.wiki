@@ -60,3 +60,23 @@ Additional labels for pre-release and build metadata are available as extensions
 **Further details**: [Semantic versioning v2.0.0 by Tom Preston-Werner](http://semver.org/)
 
 If you are unsure if your feature qualifies as a major or minor or where to put it, please contact [Maxim](https://github.com/4D44H).
+
+### updating your branch
+Assuming you are writing a new feature 'feature/supercool' and you want to integrate the latest changes from develop.
+1. git checkout feature/supercool
+2. git fetch
+3. git rebase origin origin/development
+4. git push origin/feature/supercool --force
+
+### Merging a bugfix or feature
+Assuming you wrote a new feature 'feature/supercool' and you want to integrate it into develop.
+1. git checkout feature/supercool
+2. git fetch
+3. git rebase origin origin/development
+4. git checkout development
+5. git rebase origin/development
+6. git merge --ff-only feature/supercool 
+6.a git merge --squash feature/supercool
+
+6 will take your commits and place them on top of the head of develop
+alternatively you can use 6.a, this will squash your commits to a single one 
