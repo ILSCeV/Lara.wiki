@@ -62,21 +62,23 @@ git config --global pull.rebase true
 Assuming you are writing a new feature **feature/supercool** and you want to integrate the latest changes from **develop**:
  1. ```git checkout feature/supercool```
  2. ```git fetch```
- 3. ```git rebase origin origin/development```
+ 3. ```git rebase origin origin/develop```
  4. ```git push origin/feature/supercool --force```
 
 ### Merging a bugfix or a feature
 Assuming you wrote a new feature **feature/supercool** and you want to integrate it into **develop**:
  1. ```git checkout feature/supercool```
  2. ```git fetch```
- 3. ```git rebase origin origin/development```
- 4. ```git checkout development```
- 5. ```git rebase origin/development```
- 6. ```git merge --ff-only feature/supercool```
- 7. ```git merge --squash feature/supercool```
+ 3. ```git rebase origin/develop```
+ 4. ```git checkout develop```
+ 5. ```git rebase origin/develop```
+ 6. Choose one:
+ 
+  - A) ```git merge --ff-only feature/supercool```
+  - B) ```git merge --squash feature/supercool```
 
-**Step 6** will take your commits and place them on top of the head of **develop**.
-Alternatively, you can use **step 7** - this will squash your commits to a single one. 
+**Step 6-A** will take your commits and place them on top of the head of **develop**.
+Alternatively, you can use **step 6-B** - this will squash your commits to a single one. 
 
 
 ## Versioning
