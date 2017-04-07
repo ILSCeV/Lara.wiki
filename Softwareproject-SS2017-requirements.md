@@ -51,6 +51,7 @@ To allow contributors who don't know German well enough to participate in the de
 
 - All comments within the code **must** be written in **English**.
 - All variable and function names **must** be in **English**.
+- All commit messages **must** be in **English**. 
 - Issues, pull requests and bug reports *should* ideally be written in **English**, but **German** is acceptable. Important parts might be translated to English later.
 - Answers to issues / pull requests can be either in **English** or in **German** - whatever is more convenient for the participants. 
 
