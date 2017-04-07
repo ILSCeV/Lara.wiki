@@ -40,6 +40,8 @@ Both list types should share the same code base in the backend, but differ in re
 
 - We develop for [Laravel Version 5.4](https://laravel.com/docs/5.4).
 
+- We develop for modern browsers only: code should be tested in the latest versions of Firefox, Chrome and Safari, both desktop and mobile versions. Testing mobile versions on respective devices is a plus, but not required - an emulated environment (e.g. built-in browser developer tools) is sufficient. Compatibility to older versions or other browsers (e.g. Internet Explorer) is a plus, but not a requirement. 
+
 - For UX/UI elements, [Bootswatch Paper](http://bootswatch.com/paper/) elements should be used (except there is a reason not to).
 
 - Software project team should actively maintain compatibility to main Lara version and include in their project all upcoming changes made in the main production branch [**master**](https://github.com/ILSCeV/Lara).
