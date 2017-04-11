@@ -16,11 +16,15 @@ Both list types should share the same code base in the backend, but differ in re
 
 - For attendance lists it should be possible to automatically add all active club members/candidates/etc.
 
-- Three options are required: "was there", "was not there", "excused". Logged in members should be able to change their own status (on an attendance list) to "excused" with a button, but only *before* the event begins. During Attendance List creation, each member with a status "on vacation" should automatically be entered as "excused".
+- Three options are required: "was there", "was not there", "excused". 
+
+- (Optional) Logged in members should be able to change their own status (on an attendance list) to "excused" with a button, but only *before* the event begins. During Attendance List creation, each member with a status "on vacation" should automatically be entered as "excused".
+
+- Each entry in a Guest List / Attendance List should have an (optional) comment field, e.g. for notes like "+1" or "+ Max Mustermann" etc. (Similar to comments on normal shifts.) 
 
 - Changelog: every change on the list should be logged (timestamp, who made the change, etc.). Additionally, a changelog should be available on the event page, visible to club members, also updated in real time if possible.
 
-- Furthermore, a table-styled *Summary* of multiple attendance lists should be provided. Its purpose is to track CV attendance in a chosen time period (usually current month), see screenshot attached. Users should be able to choose arbitrary dates and get a table-styled view of all attendance lists in that period as columns, all active members (or manually added names) as rows, cells showing if this person attended that event. Same filters and statistics as for individual Attendance Lists should apply.
+- Furthermore, a table-styled *Summary* of multiple attendance lists should be provided. Its purpose is to track CV attendance in a chosen time period (usually current month), see screenshot attached. Users should be able to choose arbitrary dates and get a table-styled view of all attendance lists in that period as columns, all active members (or manually added names) as rows, cells showing if this person attended that event. Same filters and statistics as for individual Attendance Lists should apply.  
 
 - Both guest and attendance lists should have an option to allow editing/(un)ticking names only possible when a "change-password" is provided (except password is empty, which means anyone can edit). Users from the groups "Clubleitung" and "Admin" should be able to edit any list without knowing the password (including password change).
 
