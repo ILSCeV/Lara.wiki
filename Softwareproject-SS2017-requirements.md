@@ -3,7 +3,7 @@
 ## Overview
 Your task is to develop a module that extends events functionality by adding **Guest Lists / Attendance Lists**: in addition to existing event information and schedule, an event should show a list of people attending the event and provide authorised users with an option to tick/untick people or add/remove names. 
 
-# Requested features
+## Requested features
 - A **Guest List** is a list of persons invited to an event, usually extrenal guests at a party - similar to a guest list on Facebook events.
 An **Attendance List** is a list of club members attending a meeting, usually CV participation.
 Both list types should share the same code base in the backend, but differ in representation: basically, a guest list is a smaller version of a fully-featured attendance list, with some features turned off. 
