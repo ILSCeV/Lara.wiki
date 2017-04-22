@@ -19,7 +19,7 @@ npm install
 npm run dev
 ```
 
-- Migrate database changes (if some it throws an error "base table already exist" - the easiest way is to manually delete the "old" migrations from /database/migrations/, run the artisan command below, and then restore the files):
+- Migrate database changes (if it throws an error "base table already exist" - the easiest way is to manually delete the "old" migrations from /database/migrations/, run the artisan command below, and then restore the files):
 ```
 php artisan migrate
 ```
