@@ -1,13 +1,21 @@
 ### A list of commands to run after pulling changes from Git
 
-- composer install
-- composer dump-autoload
-- php artisan config:cache
-
-- If not done earlier, you will probably want to clean the node_modules and reinstall all
-dependencies like this:
+- Install dependencies:
 ```
-rm -r node_modules
+composer install
+```
+
+- Clear and update cache:
+```
+composer dump-autoload
+php artisan config:cache
+```
+
+- You will probably want to clean the node_modules and reinstall all
+dependencies. You will need administrator rights. Ref.: https://github.com/ILSCeV/Lara/commit/7ec8728dbf9e44fb12c8ff2daadc28a9caf42129
+```
+(Linux) rm -r node_modules 
+(Windows) rmdir node_modules /s
 npm cache clean
 npm install
 ```
