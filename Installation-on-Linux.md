@@ -71,3 +71,69 @@ Install Node (https://nodejs.org/en/) then run (in the /Lara/ directory):
 
 12. Run this once:
 ```$> php artisan config:cache ```
+
+## Installation an an Arch-Linux - based system
+1. ```# pacman -S  php php-fpm composer npm mariadb nginx git```
+2. Copy Lara files with git:
+    - open directory: ```$> cd /srv/http/```
+    - clone repository with git: ```# git clone https://github.com/ILSCeV/Lara.git ```
+
+3. Update dependencies: ```$> composer install``` 
+*(this one can take some time - don't worry, make some tea)*
+
+4. Change permissions: 
+    - ```$> cd /srv/http/```
+    - ```$> chown -R http:http Lara/```
+    - ```$> chmod -R 755 Lara/```
+    - ```$> chmod -R 777 Lara/storage```
+    - ```$> chmod -R 777 Lara/bootstrap/cache```
+     
+5. Edit /etc/nginx/nginx.conf
+```
+http{
+server {
+        listen 80 default_server;
+        listen [::]:80 default_server ipv6only=on;
+
+        root /srv/http/Lara/public;
+        index index.php index.html index.htm;
+
+        location / {
+        try_files $uri $uri/ /index.php?$query_string;
+        }
+        # Remove trailing slash to please routing system.
+        if (!-d $request_filename) {
+            rewrite     ^/(.+)/$ /$1 permanent;
+        }
+        location ~ \.php$ {
+                try_files $uri /index.php =404;
+                fastcgi_split_path_info ^(.+\.php)(/.+)$;
+                fastcgi_pass unix:/var/run/php-fpm/php-fpm.sock;
+                fastcgi_index index.php;
+                fastcgi_param SCRIPT_FILENAME $document_root$fastcgi_script_name;
+                include fastcgi_params;
+            }
+    }
+}
+```
+6. Configure Database
+- uncomment MySQL extensions in /etc/php/php.ini: ```extension=php_pdo_mysql.so```, ```extension=mysqli.so```
+- ```# mysql_secure_installation ```
+- ```# systemctl start mysqld ```
+- ```# systemctl enable mysqld ```
+
+7. Create a MySQL database named "lara":
+    - switch to MySQL: ```$> mysql –u root –p```
+    - create new database named "lara": ```$> create database lara```
+    - update database schema from /Lara/ folder: ```$> php artisan migrate --seed``` 
+    - (**Skip this step if you are using an existing production DB** or you will overwrite the data.)
+8. For **development** only:
+    - ```$> npm install ```
+    - ```$> npm run dev```
+    - This will install typescript and gulp and running gulp will compile the typescript sources to the ```bundle.js``` file in ```/public/bin/```. Note that installing all dependencies may take a while but you can already proceed with the next steps.
+9. start the http server
+- ``` systemctl start nginx ```
+- ``` systemctl enable nginx ```
+
+10. Run this once:
+```$> php artisan config:cache ```
