@@ -65,10 +65,8 @@
 10. For **development** only:
 Install Node (https://nodejs.org/en/) then run (in the /Lara/ directory):
     - ```$> npm install ```
-    - ```$> npm install --global gulp```
-    - ```$> gulp ```
-    - This will install typescript and gulp and running gulp will compile the typescript sources to the ```bundle.js``` file in ```/public/bin/```. Note that installing all dependencies may take a while but you can already proceed with the next steps.
-
+    - ```$> npm run dev```
+    - This will install typescript and other dependencies. `npm run dev` is used to build the JS/TS files from the `resources` directory to the `public` directory.
 12. Run this once:
 ```$> php artisan config:cache ```
 
