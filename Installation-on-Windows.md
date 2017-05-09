@@ -44,9 +44,10 @@
 
 10. For **development** only: install Node(https://nodejs.org/en/) then run (in the lara-vedst directory):
     - ```$> npm install ```
-    - ```$> npm install --global gulp```
-    - ```$> gulp ```
-    - This will install typescript and gulp and running gulp will compile the typescript sources to the ```bundle.js``` file in ```/public/bin/```. Note that installing all dependencies may take a while but you can already proceed with the next steps.
+    - ```$> npm run dev ```
+    - This will install typescript and gulp and running gulp will compile the typescript sources to the ```app.$HASH$.js``` file in ```/public/js/```. Note that installing all dependencies may take a while but you can already proceed with the next steps.
+
+11. All changes that you make to typescript/javascript files will require you to run `npm run dev` once again, buildingt the files from `resources/*` to `public/js`.
 
 12. Run this once:
 ```$> php artisan config:cache ```
