@@ -8,6 +8,7 @@ composer install
 - Clear and update cache:
 ```
 composer dump-autoload
+php artisan view:clear
 php artisan config:cache
 ```
 
@@ -23,5 +24,3 @@ npm run dev
 ```
 php artisan migrate
 ```
-
-- If you see errors like "exception 'Symfony\Component\Debug\Exception\FatalErrorException' with message 'Call to undefined method Illuminate\View\Factory::getFirstLoop()' " - the easiest way is to manually delete all "old" cached views from /storage/framework/views/
