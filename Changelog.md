@@ -1,10 +1,16 @@
-# 01.05.2017 - Lara 2.4.0
+# xx.xx.2017 - Lara 2.5.0 (pending)
 
 ## New features:
 - Added iCal calendar feeds: you can choose between a personal feed with event where you have a shift / public events from a section / public+internal events for a section / all public events from all sections together. Also added options to (un)publish events to the public feeds and indicators to show published status in all views.
 - Week view: added button to show or hide all comment fields at once.
 - Framework updated to Laravel 5.4, libraries updated to the latest version.
 - Multiple bugfixes and tweaks in the backend.
+
+---
+# 25.05.2017 - Lara 2.4.0
+
+## New features:
+- Daily at 04:00 Lara will automatically update names and club statuses for all members with the latest state from the LDAP-Server (ClubDB).
 
 ---
 
