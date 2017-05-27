@@ -2,7 +2,7 @@
 
 ---
 
-You can call `php artisan lara:update`to run all this commands together.
+You can call `php artisan lara:update`to run all these commands together.
 
 ---
 
