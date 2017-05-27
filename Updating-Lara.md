@@ -1,5 +1,11 @@
 ### A list of commands to run after pulling changes from Git
 
+---
+
+You can call `php artisan lara:update`to run all this commands together.
+
+---
+
 - Install dependencies:
 ```
 composer install
