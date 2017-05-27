@@ -11,7 +11,7 @@
 - Scripts: are now updated automatically - the problem with manually refreshing the page to get it working again should be gone.
 - Week view: added button to show or hide all comment fields at once.
 - Month view: scroll-to-today now works correctly if only one section is chosen.
-- Statistics: now counts events visible to own club instead of events owned by own club. This basically means that if an event is acooperation of two clubs, members from both clubs will get points now, not just the club that created the event in Lara.
+- Statistics: now counts events visible to a club instead of events owned by a club. This basically means that if an event is a cooperation of two or more clubs, members from all clubs will get points now, not just members of the club that created the event in Lara.
 - System: framework updated to Laravel 5.4, libraries updated to the latest version.
 - Multiple smaller bugfixes and tweaks in the backend.
 
