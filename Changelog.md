@@ -1,12 +1,23 @@
-# xx.xx.2017 - Lara 2.5.0 (pending)
+# xx.xx.2017 - Lara 2.x.x (pending)
 
 ## New features:
 - Added iCal calendar feeds: you can choose between a personal feed with event where you have a shift / public events from a section / public+internal events for a section / all public events from all sections together. Also added options to (un)publish events to the public feeds and indicators to show published status in all views.
-- Week view: added button to show or hide all comment fields at once.
-- Framework updated to Laravel 5.4, libraries updated to the latest version.
-- Multiple bugfixes and tweaks in the backend.
 
 ---
+
+# 27.05.2017 - Lara 2.5.0
+
+## New features and bugfixes:
+- Scripts: are now updated automatically - the problem with manually refreshing the page to get it working again should be gone.
+- Week view: added button to show or hide all comment fields at once.
+- Month view: scroll-to-today now works correctly if only one section is chosen.
+- Statistics: now counts events visible to own club instead of events owned by own club. This basically means that if an event is acooperation of two clubs, members from both clubs will get points now, not just the club that created the event in Lara.
+- System: framework updated to Laravel 5.4, libraries updated to the latest version.
+- Multiple smaller bugfixes and tweaks in the backend.
+
+---
+
+
 # 25.05.2017 - Lara 2.4.0
 
 ## New features:
