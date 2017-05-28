@@ -5,6 +5,17 @@
 
 ---
 
+
+# 28.05.2017 - Lara 2.5.1
+
+## New features and bugfixes:
+- Allowed adding multiple admins.
+- Events: now show full date incl. the year (per request).
+- Shift types: killed the bug that created a new shift type every time instead of using existing ones. A cleanup of the DB will be performed next.
+
+---
+
+
 # 27.05.2017 - Lara 2.5.0
 
 ## New features and bugfixes:
@@ -16,7 +27,6 @@
 - Multiple smaller bugfixes and tweaks in the backend.
 
 ---
-
 
 # 25.05.2017 - Lara 2.4.0
 
