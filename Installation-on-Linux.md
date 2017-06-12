@@ -70,8 +70,8 @@ Install Node (https://nodejs.org/en/) then run (in the /Lara/ directory):
 12. Run this once:
 ```$> php artisan config:cache ```
 
-13. To support task scheduling, a `cron`job should be added to `/etc/crontab`:
- - ```* * * * * root php /path/to/your/Lara/folder/artisan schedule:run >> /dev/null 2>&1```
+13. To support task scheduling, a `cron`job should be added to `/etc/crontab`, and execute in the name of the server ("apache") to prevent disowning log files:
+ - ```* * * * * apache php /path/to/your/Lara/folder/artisan schedule:run >> /dev/null 2>&1```
  - Restart the service: ```$> /etc/init.d/crond restart``` 
 
 ---
@@ -143,6 +143,6 @@ server {
 10. Run this once:
 ```$> php artisan config:cache ```
 
-13. To support task scheduling, a `cron`job should be added to `/etc/crontab`, and execute in the name of the server ("apache") to prevent disowning log files:
- - ```* * * * * apache php /path/to/your/Lara/folder/artisan schedule:run >> /dev/null 2>&1```
+13. To support task scheduling, a `cron`job should be added to `/etc/crontab`:
+ - ```* * * * * http php /path/to/your/Lara/folder/artisan schedule:run >> /dev/null 2>&1```
  - Restart the service: ```$> /etc/init.d/crond restart``` 
