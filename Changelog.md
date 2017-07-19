@@ -5,6 +5,24 @@
 
 ---
 
+# xx.xx.2017 - Lara 2.5.4 (pending)
+
+## New features and bugfixes:
+- Previous undocumented hotfix: icons for member statuses were updated.
+- Event create/edit: shifts can now reordered with drag&drop, the persons registered for a shift will remain unchanged.
+- Upgraded logging: event change history now saves all event changes, starting at adding/removing/registering for shifts and till event description or time changes.
+- You can now use emojis, e.g. in comments 😉 
+- Development: renaming models: 
+  - ScheduleEntry -> Shift, 
+  - JobType -> ShiftType, 
+  - Place -> Section.
+- Development: multiple other changes in the backend, incl. updated Webpack.
+- Development: Lara logo now represents the current environment, green = dev, yellow = beta, red = production.
+- Multiple minor bugfixes like wrong date/time formats, shift name changes made case-sensitive, and so on. 
+- Updated all libraries to the latest versions.
+
+---
+
 
 # 28.05.2017 - Lara 2.5.1
 
