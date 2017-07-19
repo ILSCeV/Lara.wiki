@@ -1,11 +1,11 @@
-# xx.xx.2017 - Lara 2.x.x (pending)
+# xx.xx.2017 - Lara x.x.x (pending)
 
 ## New features:
 - Added iCal calendar feeds: you can choose between a personal feed with event where you have a shift / public events from a section / public+internal events for a section / all public events from all sections together. Also added options to (un)publish events to the public feeds and indicators to show published status in all views.
 
 ---
 
-# xx.xx.2017 - Lara 2.5.4 (pending)
+# xx.xx.2017 - Lara x.x.x (pending)
 
 ## New features and bugfixes:
 - Previous undocumented hotfix: icons for member statuses were updated.
