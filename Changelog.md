@@ -15,7 +15,7 @@
 - Back to top button: added on mobile month view to make scrolling back up easier. (Hey Ilja!)
 - Statistics: now feature veterans who did at least one shift in the last 3 month. (Ex-members/ex-candidates/etc will come soon, those still need some work)
 - Statistics: now fully support partial shift weights, e.g. "1.2", "0.5", etc.
-- Statistics: list of person's shifts now closes on <ESC> press.
+- Statistics: list of person's shifts now closes on `<ESC>` press.
 - Admins only: as preparation for adding other ILSC sections, added UI for section management (CRUD) and generalized relevant fields to support non-bc sections.
 - Pirate language: fixed an issue with pirate language being sometimes set as default.
 - Development: renamed models: 
