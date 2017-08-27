@@ -2,6 +2,7 @@
 
 ## New features:
 - Added iCal calendar feeds: you can choose between a personal feed with event where you have a shift / public events from a section / public+internal events for a section / all public events from all sections together. Also added options to (un)publish events to the public feeds and indicators to show published status in all views.
+- You can now use emojis, e.g. in comments 😉 
 
 ---
 
