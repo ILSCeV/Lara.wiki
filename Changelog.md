@@ -11,7 +11,6 @@
 - Previous undocumented hotfix: icons for member statuses were updated.
 - Event create/edit: shifts can now be reordered with drag&drop, the persons registered for a shift will remain unchanged.
 - Upgraded logging: event change history now saves all event changes, starting at adding/removing/registering for shifts and till event description or time changes.
-- You can now use emojis, e.g. in comments 😉 
 - Back to top button: added on mobile month view to make scrolling back up easier. (Hey Ilja!)
 - Statistics: now feature veterans who did at least one shift in the last 3 month. (Ex-members/ex-candidates/etc will come soon, those still need some work)
 - Statistics: now fully support partial shift weights, e.g. "1.2", "0.5", etc.
