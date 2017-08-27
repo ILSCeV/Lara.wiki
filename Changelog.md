@@ -5,20 +5,27 @@
 
 ---
 
-# xx.xx.2017 - Lara x.x.x (pending)
+# 29.08.2017 - Lara 2.6.0
 
 ## New features and bugfixes:
 - Previous undocumented hotfix: icons for member statuses were updated.
-- Event create/edit: shifts can now reordered with drag&drop, the persons registered for a shift will remain unchanged.
+- Event create/edit: shifts can now be reordered with drag&drop, the persons registered for a shift will remain unchanged.
 - Upgraded logging: event change history now saves all event changes, starting at adding/removing/registering for shifts and till event description or time changes.
 - You can now use emojis, e.g. in comments 😉 
-- Development: renaming models: 
+- Back to top button: added on mobile month view to make scrolling back up easier. (Hey Ilja!)
+- Statistics: now feature veterans who did at least one shift in the last 3 month. (Ex-members/ex-candidates/etc will come soon, those still need some work)
+- Statistics: now fully support partial shift weights, e.g. "1.2", "0.5", etc.
+- Statistics: list of person's shifts now closes on <ESC> press.
+- Admins only: as preparation for adding other ILSC sections, added UI for section management (CRUD) and generalized relevant fields to support non-bc sections.
+- Pirate language: fixed an issue with pirate language being sometimes set as default.
+- Development: renamed models: 
   - ScheduleEntry -> Shift, 
   - JobType -> ShiftType, 
   - Place -> Section.
-- Development: multiple other changes in the backend, incl. updated Webpack.
 - Development: Lara logo now represents the current environment, green = dev, yellow = beta, red = production.
-- Multiple minor bugfixes like wrong date/time formats, shift name changes made case-sensitive, and so on. 
+- Development: multiple other changes in the backend, incl. updated Webpack.
+- Development: system logs are now stored 30 days instead of five previously.
+- Multiple minor bugfixes like wrong date/time formats, shift name changes made case-sensitive, etc. 
 - Updated all libraries to the latest versions.
 
 ---
