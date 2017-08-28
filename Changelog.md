@@ -2,7 +2,6 @@
 
 ## New features:
 - Added iCal calendar feeds: you can choose between a personal feed with event where you have a shift / public events from a section / public+internal events for a section / all public events from all sections together. Also added options to (un)publish events to the public feeds and indicators to show published status in all views.
-- You can now use emojis, e.g. in comments 😉 
 
 ---
 
@@ -10,6 +9,7 @@
 
 ## New features and bugfixes:
 - Previous undocumented hotfix: icons for member statuses were updated.
+- You can now use emojis, e.g. in comments 😉 
 - Event create/edit: shifts can now be reordered with drag&drop, the persons registered for a shift will remain unchanged.
 - Upgraded logging: event change history now saves all event changes, starting at adding/removing/registering for shifts and till event description or time changes.
 - Back to top button: added on mobile month view to make scrolling back up easier. (Hey Ilja!)
