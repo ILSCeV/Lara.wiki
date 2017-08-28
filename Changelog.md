@@ -12,7 +12,7 @@
 - You can now use emojis, e.g. in comments 😉 
 - Event create/edit: shifts can now be reordered with drag&drop, the persons registered for a shift will remain unchanged.
 - Upgraded logging: event change history now saves all event changes, starting at adding/removing/registering for shifts and till event description or time changes.
-- Back to top button: added on mobile month view to make scrolling back up easier. (Hey Ilja!)
+- Back to top button: added on mobile views to make scrolling back up easier. (Hey Ilja!)
 - Statistics: now feature not only active members, but also veterans/ex-members/ex-candidates/etc. who did at least one shift in the last three month.
 - Statistics: now fully support partial shift weights, e.g. "1.2", "0.5", etc.
 - Statistics: list of person's shifts now closes on `<ESC>` press.
