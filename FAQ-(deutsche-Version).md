@@ -39,6 +39,7 @@
 
 ---
 
-### 
+### Gibt's eine Übersicht mit mehreren Tagen, so wie bei XCell-Plan?
+Ja, in der Wochenansicht sieht man alle Öffnungen der Woche mit zugehörigen Dienstplänen.
 
 ### 
