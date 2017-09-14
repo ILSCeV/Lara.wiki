@@ -11,7 +11,7 @@
 - **Umfragen**: 
 
 
-### Welche Vorteile bringt Lara gegenüber der alten XCell-Plan?
+### Welche Vorteile bringt Lara gegenüber dem alten XCell-Plan?
 - **Besserer Übersicht**: die Monats- und Wwchenansichten mit unterschiedlichen Filtern schaffen einen besseren Überblick über kommende Events.
 - **Vereinfachte Kulturplanung**: wenn alle Sektionen zusammen den selben Kalender führen, ist die Antwort auf die Frage "haben andere Sektionen ewas Wichtiges an dem Tag X?" nur wenige Clicks entfernt.
 
@@ -22,7 +22,7 @@
 - **Mobile-friendly**: alle Features von Lara kann man auf Smartphones/Tablets nutzen.
 - **Lokalisierung**: die Benutzeroberfläche ist auf Deutsch, Englisch und Piratensprache übersetzt.
 
-### Welche Nachteile hat Lara gegenüber der alten XCell-Plan?
+### Welche Nachteile hat Lara gegenüber dem alten XCell-Plan?
 - **Listen- statt Tabellenansicht für Dienstpläne**: bei "normalen" Veranstaltungen ist eine Liste von Diensten einfacher, jedoch bei großen Öffnungen mit aussergewöhnlich vielen Diensten werden die Listen etwas unübersichtlich. Betroffen sind z.B. Walpurgisnacht, Helloween, Wettrödeln o.Ä. 
   - **Kurzfristige Lösung**: für einzelne Events kann der alte Dienstplan genutzt werden.
   - **Langfristige Lösung**: die Tabellenansicht bzw. eine vergleichbare Alternative ist für Lara geplant. Für die Umsetzung brauchen wir mehr Programmierer bzw. mehr Zeit.
