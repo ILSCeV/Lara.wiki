@@ -1,6 +1,7 @@
 # FAQ
 
 ## Was kann Lara?
+### Für die Nutzer:
 - **Monatsansicht**: 
 - **Wochenansicht**: 
 - **Eventansicht**: 
@@ -10,6 +11,10 @@
 - **Statistik**:
 - **Umfragen**: 
 
+### Für die Clubleitung/Admins:
+- **xyz**:
+
+---
 
 ### Welche Vorteile bringt Lara gegenüber dem alten XCell-Plan?
 - **Besserer Übersicht**: die Monats- und Wwchenansichten mit unterschiedlichen Filtern schaffen einen besseren Überblick über kommende Events.
@@ -27,9 +32,12 @@
   - **Kurzfristige Lösung**: für einzelne Events kann der alte Dienstplan genutzt werden.
   - **Langfristige Lösung**: die Tabellenansicht bzw. eine vergleichbare Alternative ist für Lara geplant. Für die Umsetzung brauchen wir mehr Programmierer bzw. mehr Zeit.
 
+---
 
 ### Müssen externe Helfer sich jetzt registrieren, um einen Dienst zu machen?
 - Nein, Externe/Gäste können sich für öffentliche Veranstaltungen ganz wie früher ohne Login eintragen.
+
+---
 
 ### 
 
