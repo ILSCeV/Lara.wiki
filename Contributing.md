@@ -8,9 +8,10 @@ To allow contributors who don't know German well enough to participate in the de
 - Answers to issues / pull requests can be either in **English** or in **German** - whatever is more convenient for the participants. 
 
 ## Bug reports 
-Bug reports may be either sent directly at [Maxim](mailto:maxim.drachinskiy@bc-studentenclub.de) via E-Mail or in the form of a pull request. 
+Bug reports may be either sent directly [via E-Mail](mailto:lara@il-sc.de) or in the form of a pull request. 
 
 Please describe the problem in as many details as possible, yet at least including:
+- your device info (operating system and browser type/version)
 - where (URL) and when (time) was the problem seen?
 - what went wrong?
 - what did you expect instead?
@@ -18,7 +19,7 @@ Please describe the problem in as many details as possible, yet at least includi
 
 To encourage active collaboration **we strongly encourage pull requests, not just bug reports**!
 
-After the pull request or an email with the bug report is submitted, an issue will be opened by the current project supervisor (right now that's [Maxim](https://github.com/4D44H/)).
+After the pull request or an email with the bug report is submitted, an issue will be opened by the current project supervisor.
 
 ## I want to submit some code!
 Awesome! We try to get our code as close as possible to the following Coding Style Guides:
@@ -92,4 +93,4 @@ Additional labels for pre-release and build metadata are available as extensions
 
 **Further details**: [Semantic versioning v2.0.0 by Tom Preston-Werner](http://semver.org/)
 
-If you are unsure if your feature qualifies as a major or minor or where to put it, please contact [Maxim](https://github.com/4D44H).
+If you are unsure if your feature qualifies as a major or minor or where to put it, please contact us [via E-Mail](mailto:lara@il-sc.de).
