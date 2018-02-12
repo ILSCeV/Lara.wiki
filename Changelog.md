@@ -5,6 +5,30 @@
 
 ---
 
+# 12.02.2018 - Lara 2.7.1
+
+## New Features and bugfixes:
+- **ILSC-Lara**: multiple changes in the back in preparation to adding other ILSC sections to Lara. The most important:
+  - **Event colors**: every section now has a designated color (e.g. bc-Club is red, bc-Café is blue, etc.) that can be chosen from Google Material Palette. Main goal: separate sections by color, separate event types by icon + shade (more important events are darker).
+  - **Fluding & Marketing**: are always the color of the section they belong to (like other "normal" events).
+  - **Info events**: are always purple, no matter what section created them (because information is meant for all)
+  - **Section defaults**: each section can define default times for new events (e.g. default event start time for bc-Club is 21:00, but for bc-Café 12:00).
+  - **Event prices**: added pre-sales and doors prices to all events - these are shown when filled out while creating/editing an event.
+  - **Event marketing**: added a checkbox for facebook event ready-status and a place to add a link (these will be shown everywhere for a while, will be hidden if empty later - we are working on that bug). Also, more marketing stuff is in development.
+- **Year statistics**: now available for all logged-in members, not only CL.
+- [**Single day view**](https://lara.il-sc.de/calendar/today): added to the top navbar, and now has "back" and "forward" buttons for easier navigation.
+- **Shift order bug**: shifts now have the same order in week and event view regardless of changes made.
+- **Statistics**: fixed the bug where links to event from member's overview lead to wrong URL when the month was changed.
+- **Mobile version**: Back-to-top button slightly re-positioned to avoid problems on some devices.
+- **Week view**: minor presentation bugs fixed (lines between shifts out-of-bounds).
+- **Print version**: the footer will not be printed anymore. (Still working on the overlapping days in Firefox - use Chrome for printing for now.)
+- **Surveys**: fixed handling of "nothing chosen" in dropdown fields for non-German languages.
+- **Date validation**: added an error message if an event is being created on a wrong date (e.g. February 31st) via a URL.
+- **System**: framework updated to Laravel 5.5.
+- Multiple smaller bugfixes and tweaks in the backend.
+
+---
+
 # 29.08.2017 - Lara 2.6.0
 
 ## New features and bugfixes:
