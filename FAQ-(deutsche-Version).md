@@ -2,17 +2,24 @@
 
 ## Was kann Lara?
 ### Für die Nutzer:
-- **Monatsansicht**: 
-- **Wochenansicht**: 
-- **Eventansicht**: 
-- **Filtern nach Sektionen**:
-- **Interne und öffentliche Veranstaltungen**:
-- **Unterscheidung zwischen Externen/Gästen und Mitgliedern**:
-- **Statistik**:
-- **Umfragen**: 
+- **Monatsansicht**    
+- **Wochenansicht** 
+- **Tagesansicht**
+- **Eventansicht** 
+- **Filtern nach Sektionen**
+- **Hervorheben von Veranstaltungen, bei denen man als Dienst eingetragen ist**
+- **Interne und öffentliche Veranstaltungen**
+- **Unterscheidung zwischen Externen/Gästen und Mitgliedern**
+- **Statistik**
+- **Umfragen** 
+- **Mehrsprachigkeit**
 
 ### Für die Clubleitung/Admins:
-- **xyz**:
+- **Erstellen von Diensten**
+- **Festlegen der Wertigkeit eines Dienstes**
+- **Festlegen/Ändern des Veranstaltungstyps**
+- **Festlegen/Ändern der Sichtbarkeit von Veranstaltungen**
+- **Einfaches hinzufügen neuer Sektionen (Admins)**
 
 ---
 
