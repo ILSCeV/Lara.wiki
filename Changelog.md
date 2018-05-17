@@ -1,9 +1,28 @@
-# xx.xx.2017 - Lara x.x.x (pending)
+# xx.xx.2018 - Lara x.x.x (pending)
 
 ## New features:
 - Added iCal calendar feeds: you can choose between a personal feed with event where you have a shift / public events from a section / public+internal events for a section / all public events from all sections together. Also added options to (un)publish events to the public feeds and indicators to show published status in all views.
 
 ---
+# 15.05.2018 - Lara 3.1.1
+* Lara now has its own authentication system for sections that do not use the BC-Ldap
+* Lara now saves its own password hash after successfully logging in via the BC-Ldap
+* If the BC-ldap is not available, the last known password hash is used
+* Registered users can use their real name for the search when entering another person
+* Registered users can see their name when crossing the club name of an already registered service, this is to avoid ambiguity
+* An authorization system has been introduced in Lara → enables ILSC - wide operation
+* CL-er can authorize members of other sections for their own (eg Club-CL receives marketing rights for Café)
+* Improvements to the weekly and monthly view for better clarity
+* We now have a privacy policy → https://lara.il-sc.de/privacy
+* Conflict detection when 2 people try to register for the same service at the same time
+
+# 03.04.2018 - Lara 2.8.4
+ * Template management support
+ * filtering templates on event creation page
+ * syncronizing bd - Club events
+ * search functions for shifttypes
+ * additional management functions for shifttypes
+
 
 # 12.02.2018 - Lara 2.7.1
 
