@@ -2,6 +2,12 @@
 
 ## New features:
 - Added iCal calendar feeds: you can choose between a personal feed with event where you have a shift / public events from a section / public+internal events for a section / all public events from all sections together. Also added options to (un)publish events to the public feeds and indicators to show published status in all views.
+---
+# 01.10.2018 - Lara 3.2.2
+* give users the ability to choose if their nickname is public visible or just for logged in members
+* shifts can be optional
+* layout fixes
+* minor fixes
 
 ---
 # 15.05.2018 - Lara 3.1.1
